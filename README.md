@@ -399,7 +399,7 @@ mail
 
 **Output:**
 
-<img width="858" height="257" alt="image" src="https://github.com/user-attachments/assets/407d22cb-a5c3-4619-9461-3e5af7342680" />
+<img width="1886" height="590" alt="image" src="https://github.com/user-attachments/assets/500d0acb-afd9-49b0-a8a8-3f38816922fc" />
 
 
 
